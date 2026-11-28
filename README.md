@@ -173,6 +173,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0094-binary-tree-inorder-traversal) |
 | [1472-design-browser-history](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -185,6 +186,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0113-path-sum-ii) |
@@ -195,6 +197,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0113-path-sum-ii) |
@@ -237,6 +240,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0113-path-sum-ii) |
