@@ -1,6 +1,3 @@
-import java.util.List;
-import java.util.ArrayList;
-
 /**
  * Definition for a binary tree node.
  * public class TreeNode {
@@ -10,7 +7,7 @@ import java.util.ArrayList;
  *     TreeNode() {}
  *     TreeNode(int val) { this.val = val; }
  *     TreeNode(int val, TreeNode left, TreeNode right) {
- *     this.val = val;
+ *         this.val = val;
  *         this.left = left;
  *         this.right = right;
  *     }
@@ -18,24 +15,16 @@ import java.util.ArrayList;
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> result = new ArrayList<>();
-        helper(root, result);
-        return result;
+        List<Integer> res = new ArrayList<>();
+        dfs(root, res);
+        return res;
     }
-    
-    private void helper(TreeNode node, List<Integer> result) {
-        // Base case: if the node is null, return
+    private void dfs(TreeNode node, List<Integer> res) {
         if (node == null) {
             return;
         }
-        
-        // 1. Traverse the left subtree
-        helper(node.left, result);
-        
-        // 2. Visit the root node
-        result.add(node.val);
-        
-        // 3. Traverse the right subtree
-        helper(node.right, result);
+        dfs(node.left, res);
+        res.add(node.val);
+        dfs(node.right, res);
     }
 }
