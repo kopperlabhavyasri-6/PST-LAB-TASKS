@@ -86,6 +86,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0257-binary-tree-paths) |
@@ -171,6 +172,7 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0020-valid-parentheses) |
 | [1472-design-browser-history](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -271,4 +273,8 @@ w8-5.10[click here](https://www.hackerrank.com/challenges/java-exception-handlin
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0347-top-k-frequent-elements) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/kopperlabhavyasri-6/PST-LAB-TASKS/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
